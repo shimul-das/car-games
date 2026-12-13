@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+highscore.json
+build/web-cache/
+build/version.txt
+Python car games.zip
+
